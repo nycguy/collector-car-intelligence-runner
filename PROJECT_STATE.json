@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.1",
+  "project": "Collector Car Intelligence Runner",
+  "updated_at": "2026-11-28T19:00:00-05:00",
+  "framework": {
+    "version": "0.1.0",
+    "commit": "628677e3ce941f87cf5380b0f65a264aedc3f129",
+    "pin_file": ".engineering/PIN.json"
+  },
+  "verified_code_sha": "f6da5b0cb1397546292dc44fed4e10077e66ff3e",
+  "private_source": {
+    "repository": "nycguy/collector-car-intelligence",
+    "framework_adoption_commit": "3525ec2fcbbd6c4da2279c3d31b1d9274c75ec63"
+  },
+  "status": {
+    "execution": "Manual campaign through Sprint 35 using Google OIDC.",
+    "data_boundary": "Private rows and VINs remain ephemeral; artifacts are aggregate and allowlisted.",
+    "population_rows": 28058,
+    "analytical_acceptance": "Blocked; exploratory medians are not adjusted valuation or validated forecasts.",
+    "autonomous_dispatch": false
+  },
+  "verification": [
+    {
+      "run_id": 45233627091,
+      "result": "success",
+      "scope": "unit tests and compile"
+    },
+    {
+      "run_id": 45233701348,
+      "result": "success",
+      "scope": "manual campaign"
+    }
+  ],
+  "open_work": [
+    "Reconcile latest private analytical checkpoint with runner outputs without copying private data.",
+    "Add new analytical modes only with synthetic unit tests and aggregate artifact review.",
+    "Demonstrate fresh-session recovery from this state."
+  ],
+  "next_action": "Recover from this file, inspect commits after verified_code_sha, then select the next authorized analytical sprint.",
+  "blockers": [
+    "Automatic repository-local skill activation is unverified; AGENTS.md plus PROJECT_STATE.json is the deterministic fallback."
+  ],
+  "cost": {
+    "recurring_usd": 0,
+    "paid_resources_activated": false
+  },
+  "sensitive_data_in_checkpoint": false
+}
